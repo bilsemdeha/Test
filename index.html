@@ -96,7 +96,7 @@ $('pdf').onclick=async()=>{const b=$('pdf');b.disabled=true;b.textContent='PDF h
 $('yen').onclick=()=>yonet().catch(()=>{$('yh').textContent='Liste alınamadı, internetini kontrol et.'});
 $('cik').onclick=()=>{gizli='';$('ad').value='';$('liste').replaceChildren();$('yan').replaceChildren();sec=null;goster('gir')};
 // Son giriş zamanı (Türkiye saati). Değiştirmek için yalnızca bu tarihi düzenleyin.
-const SON=Date.parse('2026-12-27T19:00:00+03:00');
+const SON=Date.parse('2027-01-01T19:00:00+03:00');
 // Telefonun saati yanlış olabilir; önce sunucunun saatine bakılır
 const simdi=async()=>{try{const c=new AbortController(),z=setTimeout(()=>c.abort(),4000),r=await fetch(location.pathname,{method:'HEAD',cache:'no-store',signal:c.signal});clearTimeout(z);const t=Date.parse(r.headers.get('date'));if(t)return t}catch(e){}return Date.now()};
 // Sınav süresi (dakika)
